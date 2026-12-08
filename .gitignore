@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.wav
+*.safetensors
+.DS_Store
